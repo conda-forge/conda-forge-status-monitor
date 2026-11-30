@@ -1,8 +1,9 @@
 {
   "azure-pipelines": {
-    "total": 1555,
+    "total": 1571,
     "rates": {
-      "2026-11-30T07:25:00-05:00": 2,
+      "2026-11-30T07:30:00-05:00": 18,
+      "2026-11-30T07:25:00-05:00": 10,
       "2026-11-30T07:20:00-05:00": 22,
       "2026-11-30T07:15:00-05:00": 14,
       "2026-11-30T07:10:00-05:00": 17,
@@ -144,11 +145,10 @@
       "2026-11-29T19:50:00-05:00": 20,
       "2026-11-29T19:45:00-05:00": 6,
       "2026-11-29T19:40:00-05:00": 1,
-      "2026-11-29T19:35:00-05:00": 1,
-      "2026-11-29T19:30:00-05:00": 10
+      "2026-11-29T19:35:00-05:00": 1
     },
     "repos": {
-      "conda-forge/staged-recipes": 239,
+      "conda-forge/staged-recipes": 246,
       "conda-forge/awscli2-feedstock": 114,
       "conda-forge/thermofun-feedstock": 101,
       "conda-forge/root-feedstock": 83,
@@ -157,19 +157,19 @@
       "conda-forge/coverage-feedstock": 74,
       "conda-forge/edrixs-feedstock": 60,
       "conda-forge/llvmlite-feedstock": 54,
+      "conda-forge/gpaw-feedstock": 53,
       "conda-forge/pythia8-feedstock": 52,
-      "conda-forge/gpaw-feedstock": 48,
+      "conda-forge/torchdata-feedstock": 45,
       "conda-forge/apbs-feedstock": 42,
-      "conda-forge/torchdata-feedstock": 41,
       "conda-forge/hdf5plugin-feedstock": 38,
       "conda-forge/turbodbc-feedstock": 38,
+      "conda-forge/arcticdb-feedstock": 36,
       "conda-forge/fairseq-feedstock": 36,
+      "conda-forge/paraview-feedstock": 32,
       "conda-forge/boto3-feedstock": 32,
       "conda-forge/sip-feedstock": 32,
-      "conda-forge/paraview-feedstock": 31,
       "conda-forge/regex-feedstock": 30,
       "conda-forge/openusd-feedstock": 28,
-      "conda-forge/arcticdb-feedstock": 28,
       "conda-forge/pyearth-feedstock": 27,
       "conda-forge/coconut-feedstock": 26,
       "conda-forge/djc-core-feedstock": 25,
@@ -237,13 +237,13 @@
       "conda-forge/crosshair-feedstock": 7,
       "conda-forge/psfmodels-feedstock": 7,
       "conda-forge/downsample-feedstock": 7,
+      "conda-forge/pythonfmu3-feedstock": 7,
       "conda-forge/wavespectra-feedstock": 6,
       "conda-forge/capytaine-feedstock": 6,
       "conda-forge/markdownlint-cli-feedstock": 6,
       "conda-forge/r-markovchain-feedstock": 6,
       "conda-forge/pyproject-fmt-feedstock": 6,
       "conda-forge/terraform-provider-kubectl-feedstock": 6,
-      "conda-forge/pythonfmu3-feedstock": 6,
       "conda-forge/torchani-feedstock": 6,
       "conda-forge/python-metatensor-torch-feedstock": 5,
       "conda-forge/ipython_genutils-feedstock": 5,
@@ -279,9 +279,10 @@
     }
   },
   "github-actions": {
-    "total": 5969,
+    "total": 5975,
     "rates": {
-      "2026-11-30T07:25:00-05:00": 22,
+      "2026-11-30T07:30:00-05:00": 29,
+      "2026-11-30T07:25:00-05:00": 33,
       "2026-11-30T07:20:00-05:00": 91,
       "2026-11-30T07:15:00-05:00": 50,
       "2026-11-30T07:10:00-05:00": 60,
@@ -423,22 +424,21 @@
       "2026-11-29T19:50:00-05:00": 59,
       "2026-11-29T19:45:00-05:00": 42,
       "2026-11-29T19:40:00-05:00": 55,
-      "2026-11-29T19:35:00-05:00": 25,
-      "2026-11-29T19:30:00-05:00": 34
+      "2026-11-29T19:35:00-05:00": 25
     },
     "repos": {
-      "conda-forge/conda-forge-webservices": 1407,
-      "conda-forge/conda-forge-bot": 1033,
+      "conda-forge/conda-forge-webservices": 1418,
+      "conda-forge/conda-forge-bot": 1049,
       "conda-forge/uvloop-feedstock": 125,
       "conda-forge/gpaw-feedstock": 90,
       "conda-forge/pytorch-cpu-feedstock": 60,
       "conda-forge/torchdata-feedstock": 60,
       "conda-forge/torchao-feedstock": 48,
+      "conda-forge/arcticdb-feedstock": 36,
       "conda-forge/hdf5plugin-feedstock": 36,
       "conda-forge/pytorch_scatter-feedstock": 32,
       "conda-forge/regex-feedstock": 30,
       "conda-forge/omniorb-feedstock": 30,
-      "conda-forge/arcticdb-feedstock": 24,
       "conda-forge/snowflake-connector-python-feedstock": 21,
       "conda-forge/pythia8-feedstock": 20,
       "conda-forge/paraview-feedstock": 20,
@@ -520,6 +520,7 @@
       "conda-forge/astropy-iers-data-feedstock": 2,
       "conda-forge/sshfs-feedstock": 2,
       "conda-forge/edgartools-feedstock": 2,
+      "conda-forge/staged-recipes": 1,
       "conda-forge/dingo-gw-feedstock": 1,
       "conda-forge/pymilvus-feedstock": 1,
       "conda-forge/kiri-feedstock": 1,
@@ -553,8 +554,7 @@
       "conda-forge/csp-bot-commands-feedstock": 1,
       "conda-forge/ccflow-http-feedstock": 1,
       "conda-forge/hdx-python-utilities-feedstock": 1,
-      "conda-forge/ghapi-feedstock": 1,
-      "conda-forge/rhapsody-py-feedstock": 1
+      "conda-forge/ghapi-feedstock": 1
     }
   }
 }
