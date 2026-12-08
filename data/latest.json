@@ -1,8 +1,9 @@
 {
   "azure-pipelines": {
-    "total": 2289,
+    "total": 2291,
     "rates": {
-      "2026-12-08T08:15:00-05:00": 4,
+      "2026-12-08T08:20:00-05:00": 2,
+      "2026-12-08T08:15:00-05:00": 10,
       "2026-12-08T08:10:00-05:00": 49,
       "2026-12-08T08:05:00-05:00": 5,
       "2026-12-08T08:00:00-05:00": 6,
@@ -144,8 +145,7 @@
       "2026-12-07T20:40:00-05:00": 7,
       "2026-12-07T20:35:00-05:00": 14,
       "2026-12-07T20:30:00-05:00": 2,
-      "2026-12-07T20:25:00-05:00": 3,
-      "2026-12-07T20:20:00-05:00": 6
+      "2026-12-07T20:25:00-05:00": 3
     },
     "repos": {
       "conda-forge/staged-recipes": 190,
@@ -168,6 +168,7 @@
       "conda-forge/r-rlang-feedstock": 20,
       "conda-forge/arcticdb-feedstock": 19,
       "conda-forge/kaldi-feedstock": 19,
+      "conda-forge/lalsimulation-feedstock": 18,
       "conda-forge/ryaml-feedstock": 17,
       "conda-forge/lazy-object-proxy-feedstock": 16,
       "conda-forge/r-rcpp-feedstock": 16,
@@ -184,7 +185,6 @@
       "conda-forge/r-fs-feedstock": 14,
       "conda-forge/gz-common-feedstock": 14,
       "conda-forge/polyglot-sql-feedstock": 14,
-      "conda-forge/lalsimulation-feedstock": 14,
       "conda-forge/librerun-sdk-feedstock": 14,
       "conda-forge/r-cli-feedstock": 12,
       "conda-forge/slim-feedstock": 12,
@@ -204,6 +204,7 @@
       "conda-forge/eon-feedstock": 10,
       "conda-forge/ty-feedstock": 10,
       "conda-forge/ray-packages-feedstock": 10,
+      "conda-forge/light-curve-python-feedstock": 8,
       "conda-forge/python-chromedriver-binary-feedstock": 8,
       "conda-forge/bioat-feedstock": 8,
       "conda-forge/hydromt_sfincs-feedstock": 8,
@@ -223,10 +224,8 @@
       "conda-forge/pantab-feedstock": 6,
       "conda-forge/opendal-feedstock": 6,
       "conda-forge/capytaine-feedstock": 6,
-      "conda-forge/light-curve-python-feedstock": 5,
       "conda-forge/gdal-feedstock": 5,
       "conda-forge/kokkos-kernels-feedstock": 5,
-      "conda-forge/heyoka-feedstock": 5,
       "conda-forge/mysql-connector-cpp-feedstock": 4,
       "conda-forge/rubinenv-feedstock": 4,
       "conda-forge/libnfs-feedstock": 4,
@@ -275,13 +274,15 @@
       "conda-forge/yarp-feedstock": 2,
       "conda-forge/nb_conda_kernels-feedstock": 2,
       "conda-forge/pyedb-feedstock": 2,
-      "conda-forge/gufe-feedstock": 2
+      "conda-forge/gufe-feedstock": 2,
+      "conda-forge/ipsw-feedstock": 1
     }
   },
   "github-actions": {
-    "total": 8687,
+    "total": 8754,
     "rates": {
-      "2026-12-08T08:15:00-05:00": 11,
+      "2026-12-08T08:20:00-05:00": 14,
+      "2026-12-08T08:15:00-05:00": 85,
       "2026-12-08T08:10:00-05:00": 75,
       "2026-12-08T08:05:00-05:00": 55,
       "2026-12-08T08:00:00-05:00": 51,
@@ -423,23 +424,22 @@
       "2026-12-07T20:40:00-05:00": 35,
       "2026-12-07T20:35:00-05:00": 19,
       "2026-12-07T20:30:00-05:00": 24,
-      "2026-12-07T20:25:00-05:00": 12,
-      "2026-12-07T20:20:00-05:00": 21
+      "2026-12-07T20:25:00-05:00": 12
     },
     "repos": {
-      "conda-forge/conda-forge-webservices": 806,
-      "conda-forge/conda-forge-bot": 527,
+      "conda-forge/conda-forge-webservices": 840,
+      "conda-forge/conda-forge-bot": 541,
       "conda-forge/pplpy-feedstock": 63,
+      "conda-forge/dd4hep-feedstock": 57,
       "conda-forge/mapserver-feedstock": 50,
       "conda-forge/asv-feedstock": 45,
       "conda-forge/lazy-object-proxy-feedstock": 36,
-      "conda-forge/admin-requests": 31,
+      "conda-forge/admin-requests": 33,
       "conda-forge/pypdfium2-feedstock": 30,
       "conda-forge/py-crude-resource-monitor-feedstock": 28,
-      "conda-forge/dd4hep-feedstock": 27,
       "conda-forge/arcticdb-feedstock": 24,
       "conda-forge/pyoctomap-feedstock": 20,
-      "conda-forge/polyglot-sql-feedstock": 16,
+      "conda-forge/polyglot-sql-feedstock": 18,
       "conda-forge/r-cli-feedstock": 16,
       "conda-forge/scipoptsuite-feedstock": 16,
       "conda-forge/cuda-tools-feedstock": 12,
@@ -449,7 +449,6 @@
       "conda-forge/r-fs-feedstock": 12,
       "conda-forge/cuda-visual-tools-feedstock": 12,
       "conda-forge/r-magrittr-feedstock": 12,
-      "conda-forge/r-stringi-feedstock": 12,
       "conda-forge/staged-recipes": 11,
       "conda-forge/admin-migrations": 11,
       "conda-forge/grace-runtime-feedstock": 10,
@@ -470,8 +469,6 @@
       "conda-forge/r-fastglm-feedstock": 8,
       "conda-forge/r-glue-feedstock": 8,
       "conda-forge/r-utf8-feedstock": 8,
-      "conda-forge/scikit-learn-intelex-feedstock": 8,
-      "conda-forge/libxkbcommon-feedstock": 8,
       "conda-forge/openinference-instrumentation-vertexai-feedstock": 7,
       "conda-forge/cuda-libraries-static-feedstock": 6,
       "conda-forge/opendal-feedstock": 6,
@@ -507,7 +504,7 @@
       "conda-forge/kubernetes-mcp-server-feedstock": 3,
       "conda-forge/autogluon-feedstock": 3,
       "conda-forge/approvaltests-feedstock": 3,
-      "conda-forge/openinference-instrumentation-anthropic-feedstock": 3,
+      "conda-forge/anemoi-utils-feedstock": 2,
       "conda-forge/tableauhyperapi-feedstock": 2,
       "conda-forge/posthog-feedstock": 2,
       "conda-forge/arlpy-feedstock": 2,
@@ -533,7 +530,11 @@
       "conda-forge/llama-cloud-feedstock": 2,
       "conda-forge/docling-feedstock": 2,
       "conda-forge/dydxprotocol-v4-proto-py-feedstock": 2,
-      "conda-forge/anemoi-utils-feedstock": 1,
+      "conda-forge/nxselector-feedstock": 1,
+      "conda-forge/netgen-lvs-feedstock": 1,
+      "conda-forge/prophecy-build-tool-feedstock": 1,
+      "conda-forge/sonatype-guide-api-client-feedstock": 1,
+      "conda-forge/pytest-redis-feedstock": 1,
       "conda-forge/splash-inference-feedstock": 1,
       "conda-forge/rsl-rl-lib-feedstock": 1,
       "conda-forge/gixy-ng-feedstock": 1,
@@ -553,8 +554,7 @@
       "conda-forge/django-cotton-feedstock": 1,
       "conda-forge/django-debug-toolbar-feedstock": 1,
       "conda-forge/blobfile-feedstock": 1,
-      "conda-forge/vsp-otel-feedstock": 1,
-      "conda-forge/netron-feedstock": 1
+      "conda-forge/vsp-otel-feedstock": 1
     }
   }
 }
