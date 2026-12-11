@@ -1,8 +1,8 @@
 {
   "azure-pipelines": {
-    "total": 3485,
+    "total": 3490,
     "rates": {
-      "2026-12-10T21:15:00-05:00": 0,
+      "2026-12-10T21:15:00-05:00": 5,
       "2026-12-10T21:10:00-05:00": 8,
       "2026-12-10T21:05:00-05:00": 9,
       "2026-12-10T21:00:00-05:00": 20,
@@ -158,12 +158,12 @@
       "conda-forge/ghc-feedstock": 48,
       "conda-forge/grass-feedstock": 47,
       "conda-forge/dd4hep-feedstock": 42,
+      "conda-forge/mg5amcnlo-feedstock": 36,
       "conda-forge/stsynphot-feedstock": 34,
-      "conda-forge/mg5amcnlo-feedstock": 34,
       "conda-forge/polars-ds-feedstock": 34,
       "conda-forge/px-proxy-feedstock": 30,
+      "conda-forge/r-ncdf4-feedstock": 28,
       "conda-forge/zig-feedstock": 28,
-      "conda-forge/r-ncdf4-feedstock": 26,
       "conda-forge/openlineage-sql-feedstock": 26,
       "conda-forge/geant4-vmc-feedstock": 26,
       "conda-forge/dadi-feedstock": 26,
@@ -201,7 +201,6 @@
       "conda-forge/pyosmium-feedstock": 12,
       "conda-forge/mariadb-connector-c-feedstock": 12,
       "conda-forge/selenium-manager-feedstock": 11,
-      "conda-forge/rubinenv-feedstock": 11,
       "conda-forge/wesl-py-feedstock": 10,
       "conda-forge/geomodel-feedstock": 10,
       "conda-forge/scotch-feedstock": 10,
@@ -275,13 +274,14 @@
       "conda-forge/solidcraft-feedstock": 2,
       "conda-forge/qdrant-client-feedstock": 2,
       "conda-forge/pyubxutils-feedstock": 2,
+      "conda-forge/regex-feedstock": 1,
       "conda-forge/deepmd-kit-feedstock": 1
     }
   },
   "github-actions": {
-    "total": 11965,
+    "total": 12011,
     "rates": {
-      "2026-12-10T21:15:00-05:00": 0,
+      "2026-12-10T21:15:00-05:00": 46,
       "2026-12-10T21:10:00-05:00": 25,
       "2026-12-10T21:05:00-05:00": 23,
       "2026-12-10T21:00:00-05:00": 51,
@@ -427,14 +427,14 @@
       "2026-12-10T09:20:00-05:00": 154
     },
     "repos": {
-      "conda-forge/conda-forge-webservices": 2392,
       "conda-forge/nanogemm-feedstock": 77,
-      "conda-forge/conda-forge-bot": 66,
+      "conda-forge/conda-forge-bot": 76,
       "conda-forge/openlineage-sql-feedstock": 41,
       "conda-forge/zig-feedstock": 40,
       "conda-forge/python-suitesparse-graphblas-feedstock": 35,
       "conda-forge/r-ncdf4-feedstock": 24,
-      "conda-forge/ghc-feedstock": 22,
+      "conda-forge/ghc-feedstock": 23,
+      "conda-forge/conda-forge-webservices": 21,
       "conda-forge/pysz-feedstock": 20,
       "conda-forge/fenics-dolfinx-feedstock": 18,
       "conda-forge/r-mlbench-feedstock": 16,
@@ -449,7 +449,7 @@
       "conda-forge/uv-build-feedstock": 12,
       "conda-forge/px-proxy-feedstock": 12,
       "conda-forge/compiler-rt-feedstock": 12,
-      "conda-forge/r-lobstr-feedstock": 12,
+      "conda-forge/regex-feedstock": 11,
       "conda-forge/fftw-feedstock": 11,
       "conda-forge/python-metatomic-torch-feedstock": 10,
       "conda-forge/r-cairo-feedstock": 8,
@@ -466,6 +466,7 @@
       "conda-forge/dioxus-feedstock": 6,
       "conda-forge/bxdecay0-feedstock": 6,
       "conda-forge/staged-recipes": 5,
+      "conda-forge/sagemaker-mlops-feedstock": 4,
       "conda-forge/r-ellipse-feedstock": 4,
       "conda-forge/r-truncnorm-feedstock": 4,
       "conda-forge/r-prroc-feedstock": 4,
@@ -480,9 +481,9 @@
       "conda-forge/r-ggscribe-feedstock": 4,
       "conda-forge/libghostty-vt-feedstock": 4,
       "conda-forge/ipyvue-feedstock": 4,
-      "conda-forge/sagemaker-mlops-feedstock": 3,
       "conda-forge/admin-migrations": 3,
       "conda-forge/alang-feedstock": 3,
+      "conda-forge/rerun-sdk-feedstock": 3,
       "conda-forge/lance-csr-feedstock": 3,
       "conda-forge/minio-feedstock": 3,
       "conda-forge/eclib-feedstock": 3,
@@ -493,7 +494,6 @@
       "conda-forge/anaconda-catalogs-feedstock": 2,
       "conda-forge/airflow-provider-xlsx-feedstock": 2,
       "conda-forge/yfinance-ta-patterns-feedstock": 2,
-      "conda-forge/rerun-sdk-feedstock": 2,
       "conda-forge/r-modeva-feedstock": 2,
       "conda-forge/airflow-supervisor-feedstock": 2,
       "conda-forge/sagemaker-train-feedstock": 2,
@@ -521,6 +521,7 @@
       "conda-forge/lemi2seed-feedstock": 2,
       "conda-forge/aenum-feedstock": 2,
       "conda-forge/feedstock-outputs": 2,
+      "conda-forge/kernels-feedstock": 1,
       "conda-forge/codex-feedstock": 1,
       "conda-forge/livekit-plugins-silero-feedstock": 1,
       "conda-forge/google-cloud-dataproc-feedstock": 1,
@@ -553,8 +554,7 @@
       "conda-forge/openlineage-airflow-feedstock": 1,
       "conda-forge/cfn-lint-feedstock": 1,
       "conda-forge/bioio-nd2-feedstock": 1,
-      "conda-forge/xbuild-feedstock": 1,
-      "conda-forge/pcdsdevices-feedstock": 1
+      "conda-forge/xbuild-feedstock": 1
     }
   }
 }
