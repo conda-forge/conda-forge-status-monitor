@@ -1,8 +1,9 @@
 {
   "azure-pipelines": {
-    "total": 3290,
+    "total": 3280,
     "rates": {
-      "2026-12-18T23:05:00-05:00": 4,
+      "2026-12-18T23:10:00-05:00": 0,
+      "2026-12-18T23:05:00-05:00": 10,
       "2026-12-18T23:00:00-05:00": 14,
       "2026-12-18T22:55:00-05:00": 21,
       "2026-12-18T22:50:00-05:00": 14,
@@ -144,8 +145,7 @@
       "2026-12-18T11:30:00-05:00": 13,
       "2026-12-18T11:25:00-05:00": 24,
       "2026-12-18T11:20:00-05:00": 25,
-      "2026-12-18T11:15:00-05:00": 21,
-      "2026-12-18T11:10:00-05:00": 16
+      "2026-12-18T11:15:00-05:00": 21
     },
     "repos": {
       "conda-forge/staged-recipes": 151,
@@ -168,13 +168,13 @@
       "conda-forge/open3d-feedstock": 20,
       "conda-forge/gl2ps-feedstock": 19,
       "conda-forge/afterimage-feedstock": 19,
+      "conda-forge/ghc-feedstock": 18,
       "conda-forge/whenever-feedstock": 18,
       "conda-forge/fastframes-feedstock": 18,
       "conda-forge/gwollum-feedstock": 18,
       "conda-forge/cppcheck-feedstock": 17,
       "conda-forge/dscribe-feedstock": 16,
       "conda-forge/ftgl-feedstock": 16,
-      "conda-forge/ghc-feedstock": 16,
       "conda-forge/armadillo-feedstock": 16,
       "conda-forge/r-umap-feedstock": 16,
       "conda-forge/go4-feedstock": 16,
@@ -186,7 +186,9 @@
       "conda-forge/photospline-feedstock": 12,
       "conda-forge/smspp-project-feedstock": 12,
       "conda-forge/mgis-feedstock": 12,
+      "conda-forge/r-qqconf-feedstock": 12,
       "conda-forge/r-traminer-feedstock": 12,
+      "conda-forge/r-dbarts-feedstock": 12,
       "conda-forge/r-epi-feedstock": 12,
       "conda-forge/litellm-feedstock": 12,
       "conda-forge/cchecksum-feedstock": 11,
@@ -196,8 +198,6 @@
       "conda-forge/r-statmod-feedstock": 10,
       "conda-forge/aimrocks-feedstock": 10,
       "conda-forge/pandoc-feedstock": 10,
-      "conda-forge/r-qqconf-feedstock": 10,
-      "conda-forge/r-dbarts-feedstock": 10,
       "conda-forge/zig-feedstock": 9,
       "conda-forge/r-thisutils-feedstock": 9,
       "conda-forge/gdal-feedstock": 9,
@@ -279,9 +279,10 @@
     }
   },
   "github-actions": {
-    "total": 9819,
+    "total": 9761,
     "rates": {
-      "2026-12-18T23:05:00-05:00": 26,
+      "2026-12-18T23:10:00-05:00": 7,
+      "2026-12-18T23:05:00-05:00": 45,
       "2026-12-18T23:00:00-05:00": 34,
       "2026-12-18T22:55:00-05:00": 45,
       "2026-12-18T22:50:00-05:00": 62,
@@ -423,12 +424,11 @@
       "2026-12-18T11:30:00-05:00": 50,
       "2026-12-18T11:25:00-05:00": 72,
       "2026-12-18T11:20:00-05:00": 94,
-      "2026-12-18T11:15:00-05:00": 63,
-      "2026-12-18T11:10:00-05:00": 84
+      "2026-12-18T11:15:00-05:00": 63
     },
     "repos": {
-      "conda-forge/conda-forge-webservices": 203,
-      "conda-forge/conda-forge-bot": 103,
+      "conda-forge/conda-forge-webservices": 219,
+      "conda-forge/conda-forge-bot": 106,
       "conda-forge/fastjet-feedstock": 85,
       "conda-forge/numcosmo-feedstock": 60,
       "conda-forge/admin-requests": 43,
@@ -470,6 +470,8 @@
       "conda-forge/admin-migrations": 5,
       "conda-forge/photospline-feedstock": 5,
       "conda-forge/healpy-feedstock": 5,
+      "conda-forge/rapidfuzz-feedstock": 4,
+      "conda-forge/r-unmarked-feedstock": 4,
       "conda-forge/dagster-feedstock": 4,
       "conda-forge/r-matchit-feedstock": 4,
       "conda-forge/r-idefix-feedstock": 4,
@@ -492,16 +494,15 @@
       "conda-forge/libcusolvermp-feedstock": 4,
       "conda-forge/shader-slang-feedstock": 4,
       "conda-forge/sqruff-feedstock": 4,
-      "conda-forge/cellpy-feedstock": 4,
-      "conda-forge/rapidfuzz-feedstock": 3,
       "conda-forge/healpix_cxx-feedstock": 3,
       "conda-forge/tempo2-feedstock": 3,
       "conda-forge/staged-recipes": 3,
       "conda-forge/commitlint-rs-feedstock": 3,
       "conda-forge/sofa-beamadapter-feedstock": 3,
       "conda-forge/cyclopts-feedstock": 3,
+      "conda-forge/r-mipfp-feedstock": 2,
+      "conda-forge/r-treemap-feedstock": 2,
       "conda-forge/r-learnr-feedstock": 2,
-      "conda-forge/r-unmarked-feedstock": 2,
       "conda-forge/r-mlpack-feedstock": 2,
       "conda-forge/r-rmzqc-feedstock": 2,
       "conda-forge/r-minerva-feedstock": 2,
@@ -553,8 +554,7 @@
       "conda-forge/dynamic-metadata-feedstock": 1,
       "conda-forge/pinotdb-feedstock": 1,
       "conda-forge/livekit-plugins-openai-feedstock": 1,
-      "conda-forge/gotranx-feedstock": 1,
-      "conda-forge/crewai-suite-feedstock": 1
+      "conda-forge/gotranx-feedstock": 1
     }
   }
 }
