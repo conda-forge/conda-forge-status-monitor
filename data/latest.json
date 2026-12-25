@@ -1,8 +1,9 @@
 {
   "azure-pipelines": {
-    "total": 2041,
+    "total": 2055,
     "rates": {
-      "2026-12-24T19:10:00-05:00": 8,
+      "2026-12-24T19:15:00-05:00": 11,
+      "2026-12-24T19:10:00-05:00": 24,
       "2026-12-24T19:05:00-05:00": 2,
       "2026-12-24T19:00:00-05:00": 9,
       "2026-12-24T18:55:00-05:00": 15,
@@ -144,8 +145,7 @@
       "2026-12-24T07:35:00-05:00": 14,
       "2026-12-24T07:30:00-05:00": 22,
       "2026-12-24T07:25:00-05:00": 19,
-      "2026-12-24T07:20:00-05:00": 9,
-      "2026-12-24T07:15:00-05:00": 13
+      "2026-12-24T07:20:00-05:00": 9
     },
     "repos": {
       "conda-forge/svmtk-feedstock": 79,
@@ -162,6 +162,7 @@
       "conda-forge/r-spray-feedstock": 20,
       "conda-forge/r-pmcmrplus-feedstock": 20,
       "conda-forge/libcxx-feedstock": 19,
+      "conda-forge/polyscope-feedstock": 18,
       "conda-forge/fastar-feedstock": 18,
       "conda-forge/xtensor-io-feedstock": 17,
       "conda-forge/staged-recipes": 16,
@@ -175,6 +176,7 @@
       "conda-forge/r-rknn-feedstock": 14,
       "conda-forge/r-hmisc-feedstock": 14,
       "conda-forge/numcodecs-feedstock": 14,
+      "conda-forge/r-pec-feedstock": 12,
       "conda-forge/r-survauc-feedstock": 12,
       "conda-forge/r-mendelianrandomization-feedstock": 12,
       "conda-forge/r-distcomp-feedstock": 12,
@@ -188,9 +190,8 @@
       "conda-forge/ghcup-feedstock": 12,
       "conda-forge/r-textrecipes-feedstock": 12,
       "conda-forge/r-drake-feedstock": 12,
-      "conda-forge/r-irace-feedstock": 12,
       "conda-forge/witr-feedstock": 11,
-      "conda-forge/r-pec-feedstock": 10,
+      "conda-forge/r-cooccur-feedstock": 10,
       "conda-forge/r-rcppalgos-feedstock": 10,
       "conda-forge/fenics-dolfinx-feedstock": 10,
       "conda-forge/dovi_tool-feedstock": 9,
@@ -216,7 +217,6 @@
       "conda-forge/r-flexsurv-feedstock": 8,
       "conda-forge/r-netrep-feedstock": 8,
       "conda-forge/r-vinereg-feedstock": 8,
-      "conda-forge/r-genie-feedstock": 8,
       "conda-forge/riskfolio-lib-feedstock": 7,
       "conda-forge/huira-feedstock": 7,
       "conda-forge/awscli2-feedstock": 7,
@@ -250,7 +250,6 @@
       "conda-forge/msedit-feedstock": 6,
       "conda-forge/primp-feedstock": 5,
       "conda-forge/gwq-feedstock": 5,
-      "conda-forge/r-cooccur-feedstock": 4,
       "conda-forge/nickel-feedstock": 4,
       "conda-forge/r-qs-feedstock": 4,
       "conda-forge/r-mbest-feedstock": 4,
@@ -275,13 +274,15 @@
       "conda-forge/nebi-feedstock": 3,
       "conda-forge/cargo-zigbuild-feedstock": 3,
       "conda-forge/r-vctrs-feedstock": 2,
-      "conda-forge/r-marquee-feedstock": 2
+      "conda-forge/r-marquee-feedstock": 2,
+      "conda-forge/r-spatialreg-feedstock": 1
     }
   },
   "github-actions": {
-    "total": 8813,
+    "total": 8794,
     "rates": {
-      "2026-12-24T19:10:00-05:00": 29,
+      "2026-12-24T19:15:00-05:00": 31,
+      "2026-12-24T19:10:00-05:00": 40,
       "2026-12-24T19:05:00-05:00": 33,
       "2026-12-24T19:00:00-05:00": 33,
       "2026-12-24T18:55:00-05:00": 36,
@@ -423,16 +424,15 @@
       "2026-12-24T07:35:00-05:00": 68,
       "2026-12-24T07:30:00-05:00": 70,
       "2026-12-24T07:25:00-05:00": 83,
-      "2026-12-24T07:20:00-05:00": 103,
-      "2026-12-24T07:15:00-05:00": 61
+      "2026-12-24T07:20:00-05:00": 103
     },
     "repos": {
-      "conda-forge/conda-forge-webservices": 1103,
-      "conda-forge/conda-forge-bot": 839,
+      "conda-forge/conda-forge-webservices": 1122,
+      "conda-forge/conda-forge-bot": 849,
       "conda-forge/rpds-py-feedstock": 155,
       "conda-forge/geventhttpclient-feedstock": 73,
       "conda-forge/staged-recipes": 38,
-      "conda-forge/ghc-feedstock": 28,
+      "conda-forge/ghc-feedstock": 29,
       "conda-forge/css_inline-feedstock": 20,
       "conda-forge/hypothesis-feedstock": 18,
       "conda-forge/admin-migrations": 17,
@@ -449,6 +449,7 @@
       "conda-forge/riskfolio-lib-feedstock": 9,
       "conda-forge/django-constance-feedstock": 9,
       "conda-forge/openmodelica-feedstock": 9,
+      "conda-forge/nickel-feedstock": 8,
       "conda-forge/zenith-feedstock": 8,
       "conda-forge/admin-requests": 8,
       "conda-forge/r-qs-feedstock": 8,
@@ -460,15 +461,14 @@
       "conda-forge/r-hyper2-feedstock": 8,
       "conda-forge/r-gmisc-feedstock": 8,
       "conda-forge/r-rms-feedstock": 8,
-      "conda-forge/nickel-feedstock": 7,
       "conda-forge/pytorch-cpu-feedstock": 7,
       "conda-forge/herwig-feedstock": 7,
-      "conda-forge/rust-feedstock": 7,
+      "conda-forge/code-aster-feedstock": 6,
       "conda-forge/r-glmmtmb-feedstock": 6,
       "conda-forge/vega-cli-feedstock": 6,
       "conda-forge/r-spray-feedstock": 6,
       "conda-forge/hyperframes-feedstock": 6,
-      "conda-forge/code-aster-feedstock": 5,
+      "conda-forge/r-pgirmess-feedstock": 4,
       "conda-forge/r-agricolae-feedstock": 4,
       "conda-forge/r-pec-feedstock": 4,
       "conda-forge/rigolwfm-feedstock": 4,
@@ -509,14 +509,15 @@
       "conda-forge/r-monobin-feedstock": 4,
       "conda-forge/r-superpower-feedstock": 4,
       "conda-forge/r-wikidatar-feedstock": 4,
-      "conda-forge/webpack-cli-feedstock": 4,
-      "conda-forge/r-pgirmess-feedstock": 3,
+      "conda-forge/thepeg-feedstock": 3,
+      "conda-forge/r-cooccur-feedstock": 3,
       "conda-forge/cloup-feedstock": 3,
       "conda-forge/stack-feedstock": 3,
       "conda-forge/libsemigroups-feedstock": 3,
       "conda-forge/conda-forge-pinning-feedstock": 3,
       "conda-forge/ghcup-feedstock": 3,
-      "conda-forge/r-cooccur-feedstock": 2,
+      "conda-forge/r-spatialreg-feedstock": 2,
+      "conda-forge/micromamba-pixi-releases": 2,
       "conda-forge/miniforge": 2,
       "conda-forge/grheat-feedstock": 2,
       "conda-forge/pygrin-feedstock": 2,
@@ -544,7 +545,7 @@
       "conda-forge/conda-smithy": 2,
       "conda-forge/r-blogdown-feedstock": 2,
       "conda-forge/r-runjags-feedstock": 2,
-      "conda-forge/xeus-octave-feedstock": 2,
+      "conda-forge/by-the-numbers": 1,
       "conda-forge/miniforge-images": 1,
       "conda-forge/openfeature-flagd-core-feedstock": 1,
       "conda-forge/openfeature-provider-flagd-feedstock": 1,
@@ -553,8 +554,7 @@
       "conda-forge/scipy-stubs-feedstock": 1,
       "conda-forge/stingray-feedstock": 1,
       "conda-forge/sdv-feedstock": 1,
-      "conda-forge/arrayff-feedstock": 1,
-      "conda-forge/rxnetgen-feedstock": 1
+      "conda-forge/arrayff-feedstock": 1
     }
   }
 }
